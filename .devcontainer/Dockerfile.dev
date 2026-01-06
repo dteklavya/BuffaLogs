@@ -28,7 +28,8 @@ RUN pip install --no-cache-dir \
     black \
     pylint \
     flake8 \
-    uwsgi
+    uwsgi \
+    debugpy
 
 # Copy application code
 COPY buffalogs/ /opt/certego/buffalogs/

@@ -85,6 +85,27 @@
             ],
             "justMyCode": false,
             "django": true
+        },
+        {
+            "name": "Python: Django Debug Service",
+            "type": "debugpy",
+            "request": "attach",
+            "connect": {
+                "host": "localhost",
+                "port": 5678
+            },
+            "pathMappings": [
+                {
+                    "localRoot": "${workspaceFolder}",
+                    "remoteRoot": "/opt/certego/buffalogs"
+                }
+            ],
+            "justMyCode": false,
+            "django": true,
+            "presentation": {
+                "hidden": false,
+                "group": "Docker Debug"
+            }
         }
     ]
 }

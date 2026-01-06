@@ -7,7 +7,7 @@
     "shutdownAction": "stopCompose",
     "remoteUser": "root",
     "postCreateCommand": "pip install --no-cache-dir django-debug-toolbar && python manage.py migrate",
-    "postStartCommand": "./run_dev.sh",
+    // "postStartCommand": "./run_dev.sh",
     "forwardPorts": [8000, 5433, 5672, 15672],
     "portsAttributes": {
         "8000": {
