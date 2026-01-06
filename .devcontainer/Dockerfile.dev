@@ -36,7 +36,6 @@ COPY buffalogs/ /opt/certego/buffalogs/
 RUN chmod +x /opt/certego/buffalogs/run.sh
 RUN chmod +x /opt/certego/buffalogs/run_worker.sh
 RUN chmod +x /opt/certego/buffalogs/run_beat.sh
-RUN chmod +x /opt/certego/buffalogs/run_dev.sh
 
 WORKDIR /opt/certego/buffalogs/
 
